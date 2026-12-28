@@ -34,6 +34,7 @@ of eight.
 | [retail-customer-analytics](https://github.com/Saad1939/retail-customer-analytics) | 1.07M transactions cleaned, modelled in SQL and turned into RFM segments, cohort retention and a Streamlit dashboard | Python, pandas, DuckDB, Streamlit |
 | [cairo-air-quality](https://github.com/Saad1939/cairo-air-quality) | Three years of hourly Cairo air quality from a public API, with a documented AQI implementation and a daily-refreshing dashboard | Python, Open-Meteo API, Streamlit, GitHub Actions |
 | [Sallah-Call-Center-Performance-](https://github.com/Saad1939/Sallah-Call-Center-Performance-) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
+| [chinook-store-analysis](https://github.com/Saad1939/chinook-store-analysis) | SQL analysis of a digital store database: revenue concentration, catalogue performance, top customers and support-team load, with reproducible queries and results | SQL, SQLite, Python |
 
 ### Machine learning
 
@@ -50,6 +51,7 @@ of eight.
 | customer-churn-prediction | ROC AUC 0.835 and PR AUC 0.618 on a held-out 20% test set; contacting the riskiest 20% reaches 49.7% of churners, 2.49× better than random | 5-fold cross-validation for model choice, test set scored once |
 | cairo-air-quality | Mean PM2.5 23.7 µg/m³, 4.7× the WHO annual guideline; 93.4% of days above the WHO 24-hour guideline; AQI implementation matches the API within 10 points in 98.3% of hours | 25,992 hourly records, three years, one grid point for Cairo |
 | Sallah call-centre dashboard | Three months of call data consolidated in Power Query into a KPI model with service level, abandonment rate and ASA by agent and project | Built from the monthly source files; the repo's README carries the caveats |
+| chinook-store-analysis | $2,328.60 revenue across 412 invoices; USA is 22.5% of revenue, Rock is the top genre at $826.65, and 43.4% of the 3,503-track catalogue has never sold | 25 SQL queries run against the included SQLite database; results written to CSVs in the repo |
 
 ## Stack
 
@@ -66,7 +68,7 @@ My working stack:
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-1f4e5f?style=flat-square&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-1f4e5f?style=flat-square&logo=git&logoColor=white)
 
-Also used in the projects below, and part of the work I am building on:
+Also used in the projects above, and part of the work I am building on:
 ![Streamlit](https://img.shields.io/badge/Streamlit-6b7c85?style=flat-square&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-6b7c85?style=flat-square&logo=plotly&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-6b7c85?style=flat-square&logo=duckdb&logoColor=white)
