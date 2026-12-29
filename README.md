@@ -33,7 +33,7 @@ of eight.
 | --- | --- | --- |
 | [retail-customer-analytics](https://github.com/Saad1939/retail-customer-analytics) | 1.07M transactions cleaned, modelled in SQL and turned into RFM segments, cohort retention and a Streamlit dashboard | Python, pandas, DuckDB, Streamlit |
 | [cairo-air-quality](https://github.com/Saad1939/cairo-air-quality) | Three years of hourly Cairo air quality from a public API, with a documented AQI implementation and a daily-refreshing dashboard | Python, Open-Meteo API, Streamlit, GitHub Actions |
-| [Sallah-Call-Center-Performance-](https://github.com/Saad1939/Sallah-Call-Center-Performance-) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
+| [sallah-call-center-performance](https://github.com/Saad1939/sallah-call-center-performance) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
 | [chinook-store-analysis](https://github.com/Saad1939/chinook-store-analysis) | SQL analysis of a digital store database: revenue concentration, catalogue performance, top customers and support-team load, with reproducible queries and results | SQL, SQLite, Python |
 
 ### Machine learning
