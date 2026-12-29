@@ -22,8 +22,8 @@ Every project below states its data source, its method and its measured results.
 Where a number is an estimate or a small sample, the README says so.
 
 My graduation project, **FireGuard**, is a real-time fire and smoke detection system
-with a Flutter mobile app. I worked on the UI/UX and the mobile application in a team
-of eight.
+with a Flutter mobile app. My part was the AI detection model, in a team of
+eight.
 
 ## Projects
 
