@@ -31,6 +31,7 @@ eight.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
+| [egypt-inflation-analysis-2019-2026](https://github.com/Saad1939/egypt-inflation-analysis-2019-2026) | 1st-place NTI graduation project (team of 4): 20,407 CAPMAS CPI rows turned into purchasing-power analysis, a Power BI dashboard and a 23-view interactive site | Excel, Python, Power BI, HTML |
 | [retail-customer-analytics](https://github.com/Saad1939/retail-customer-analytics) | 1.07M transactions cleaned, modelled in SQL and turned into RFM segments, cohort retention and a Streamlit dashboard | Python, pandas, DuckDB, Streamlit |
 | [cairo-air-quality](https://github.com/Saad1939/cairo-air-quality) | Three years of hourly Cairo air quality from a public API, with a documented AQI implementation and a daily-refreshing dashboard | Python, Open-Meteo API, Streamlit, GitHub Actions |
 | [sallah-call-center-performance](https://github.com/Saad1939/sallah-call-center-performance) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
@@ -47,6 +48,7 @@ eight.
 
 | Project | Result | How it was measured |
 | --- | --- | --- |
+| egypt-inflation-analysis-2019-2026 | 100 EGP from January 2019 was worth 32.69 EGP in November 2026; headline CPI reached 301.028, with annual inflation at 14.1%, down from a 40.3% peak in September 2023 | 20,407 CAPMAS CPI rows across 95 months, 12 divisions and total/urban/rural scopes |
 | retail-customer-analytics | £17.38M revenue across 36,594 orders; the top 20% of customers are 77.2% of revenue; about 23% of a cohort orders again the month after its first order | Full dataset, cleaning rules and row counts documented in the repo |
 | customer-churn-prediction | ROC AUC 0.835 and PR AUC 0.618 on a held-out 20% test set; contacting the riskiest 20% reaches 49.7% of churners, 2.49× better than random | 5-fold cross-validation for model choice, test set scored once |
 | cairo-air-quality | Mean PM2.5 23.7 µg/m³, 4.7× the WHO annual guideline; 93.4% of days above the WHO 24-hour guideline; AQI implementation matches the API within 10 points in 98.3% of hours | 25,992 hourly records, three years, one grid point for Cairo |
