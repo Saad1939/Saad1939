@@ -31,7 +31,7 @@ eight.
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [egypt-inflation-analysis-2019-2026](https://github.com/Saad1939/egypt-inflation-analysis-2019-2026) | 1st-place NTI graduation project (team of 4): 20,407 CAPMAS CPI rows turned into purchasing-power analysis, a Power BI dashboard and a 23-view interactive site | Excel, Python, Power BI, HTML |
+| [egypt-inflation-analysis-2019-2026](https://github.com/Saad1939/egypt-inflation-analysis-2019-2026) | 1st-place NTI graduation project (team of 4; my part: analysis, modeling and visualization of 20,407 CAPMAS CPI observations across 12 divisions, Jan 2019–Nov 2026, built in Excel, Python and Power BI) | Excel, Python, Power BI, HTML |
 | [retail-customer-analytics](https://github.com/Saad1939/retail-customer-analytics) | 1.07M transactions cleaned, modelled in SQL and turned into RFM segments, cohort retention and a Streamlit dashboard | Python, pandas, DuckDB, Streamlit |
 | [cairo-air-quality](https://github.com/Saad1939/cairo-air-quality) | Three years of hourly Cairo air quality from a public API, with a documented AQI implementation and a daily-refreshing dashboard | Python, Open-Meteo API, Streamlit, GitHub Actions |
 | [sallah-call-center-performance](https://github.com/Saad1939/sallah-call-center-performance) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
