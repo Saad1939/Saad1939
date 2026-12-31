@@ -34,7 +34,6 @@ eight.
 | [egypt-inflation-analysis-2019-2026](https://github.com/Saad1939/egypt-inflation-analysis-2019-2026) | 1st-place NTI graduation project (team of 4; my part: analysis, modeling and visualization of 20,407 CAPMAS CPI observations across 12 divisions, Jan 2019–Nov 2026, built in Excel, Python and Power BI) | Excel, Python, Power BI, HTML |
 | [retail-customer-analytics](https://github.com/Saad1939/retail-customer-analytics) | 1.07M transactions cleaned, modelled in SQL and turned into RFM segments, cohort retention and a Streamlit dashboard | Python, pandas, DuckDB, Streamlit |
 | [cairo-air-quality](https://github.com/Saad1939/cairo-air-quality) | Three years of hourly Cairo air quality from a public API, with a documented AQI implementation and a daily-refreshing dashboard | Python, Open-Meteo API, Streamlit, GitHub Actions |
-| [sallah-call-center-performance](https://github.com/Saad1939/sallah-call-center-performance) | Power BI dashboard for call-centre KPIs: service level, abandonment rate, average speed of answer, agent efficiency | Power BI, Power Query, DAX |
 | [chinook-store-analysis](https://github.com/Saad1939/chinook-store-analysis) | SQL analysis of a digital store database: revenue concentration, catalogue performance, top customers and support-team load, with reproducible queries and results | SQL, SQLite, Python |
 
 ### Machine learning
@@ -52,7 +51,6 @@ eight.
 | retail-customer-analytics | £17.38M revenue across 36,594 orders; the top 20% of customers are 77.2% of revenue; about 23% of a cohort orders again the month after its first order | Full dataset, cleaning rules and row counts documented in the repo |
 | customer-churn-prediction | ROC AUC 0.835 and PR AUC 0.618 on a held-out 20% test set; contacting the riskiest 20% reaches 49.7% of churners, 2.49× better than random | 5-fold cross-validation for model choice, test set scored once |
 | cairo-air-quality | Mean PM2.5 23.7 µg/m³, 4.7× the WHO annual guideline; 93.4% of days above the WHO 24-hour guideline; AQI implementation matches the API within 10 points in 98.3% of hours | 25,992 hourly records, three years, one grid point for Cairo |
-| Sallah call-centre dashboard | Three months of call data consolidated in Power Query into a KPI model with service level, abandonment rate and ASA by agent and project | Built from the monthly source files; the repo's README carries the caveats |
 | chinook-store-analysis | $2,328.60 revenue across 412 invoices; USA is 22.5% of revenue, Rock is the top genre at $826.65, and 43.4% of the 3,503-track catalogue has never sold | 25 SQL queries run against the included SQLite database; results written to CSVs in the repo |
 
 ## Stack
